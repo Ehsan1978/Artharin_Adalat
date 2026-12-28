@@ -1,0 +1,15 @@
+interface:
+  display_name: Artharin Adalat Ain 2003
+  short_description: Bangladesh loan recovery litigation and remedies
+  default_prompt: Use $artharin-adalat-ain-2003 to give a concise opinion on my client’s
+    remedies, jurisdiction and grounds, with one-line summaries of relevant cases
+    and any conflicting authorities.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
