@@ -1,11 +1,13 @@
 # Artharin Adalat Ain 2003
 
+**Version 1.2.0** — 1 January 2027.
+
 A Bangladesh legal research and litigation advisory skill for the Artha Rin Adalat Ain, 2003 (অর্থ ঋণ আদালত আইন, ২০০৩).
 
 ## What it does
 
 - Analyses remedies, maintainability, jurisdiction, grounds, statutory requirements and deadlines.
-- Requires the bundled bilingual reference book, 391-page Artha Rin Adalat Ain digest and alphabetical decisions digest, Bangladesh Supreme Court Bulletin, Law Messenger BD, and complete page-by-page consideration of both Supreme Court judgment collections.
+- Requires the bundled bilingual reference book, 391-page Artha Rin Adalat Ain digest, 273-page K and 138-page E reference volumes, and alphabetical decisions digest, Bangladesh Supreme Court Bulletin, Law Messenger BD, and complete page-by-page consideration of both Supreme Court judgment collections.
 - Gives concise legal opinions and separate one-line case summaries, identifies inconsistent and overruled authorities, and drafts court documents only on express request.
 
 ## Use
@@ -18,6 +20,8 @@ Example: “My client's Artha Rin suit has been decreed. Can I file a writ petit
 
 - [Bilingual reference book and chapter index](references/artha-rin-book-index.md)
 - [Artha Rin Adalat Ain, 2003 — Digest (391 physical PDF pages)](references/artha-rin-adalat-2003-digest.md)
+- [Artha Rin Adalat Ain, 2003 — K reference volume (273 physical PDF pages)](references/artha-rin-adalat-k.md)
+- [Artha Rin Adalat Ain, 2003 — E reference volume (138 physical PDF pages)](references/artha-rin-adalat-e.md)
 - [Alphabetical decisions digest](references/decisions-all-2016.md)
 - [Research protocol](references/research-protocol.md)
 - [Issue checklist](references/issue-checklist.md)
